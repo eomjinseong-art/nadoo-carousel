@@ -1,0 +1,51 @@
+{
+ "slug": "aws-quick-docs-20261201-1300",
+ "date": "2026-12-01T13:00:00+09:00",
+ "title": "AI가 내 문서에 직접 손댄다 — 아마존 AWS Quick 문서·시트·발표 공개",
+ "summary": "AWS 11/30 발표: AWS Quick에 Quick Docs·Sheets·Slides. 사람과 AI 에이전트가 한 파일에서 작업(댓글로 수정 요청, 변경 추적·출처 기록, AI 커서). 시트는 함수 500개+·피벗, CRM·DB 연결 시 수정 제안. Docs 12월 프리뷰(관리자 신청, 서울 리전 없음), Sheets·Slides 2027년 1월 프리뷰. 아마존 직원 월 15만 명+ 사용. Quick 구독 필요·추가 요금 없음(보도), Quick 무료 요금제 있음.",
+ "tags": [
+  "AI트렌드",
+  "아마존",
+  "AI업무",
+  "업무자동화",
+  "나두Ai"
+ ],
+ "slides": [
+  {
+   "image": "slide-01.png",
+   "text": "내 문서 속 AI 동료 등장\nAI가 파일 안에서 같이 고친다\n문서·시트·발표 자료까지\n고친 곳은 승인해야 반영"
+  },
+  {
+   "image": "slide-02.png",
+   "text": "AWS Quick 문서 3종\n아마존 AWS가 11월 30일 공개\nQuick Docs·Sheets·Slides\n사람과 AI가 한 파일에서 작업"
+  },
+  {
+   "image": "slide-03.png",
+   "text": "날짜로 보면\n문서(Docs) 12월 시험판 시작\n시트·발표는 2027년 1월 시험판\n아마존 직원 월 15만 명+ 이미 사용"
+  },
+  {
+   "image": "slide-04.png",
+   "text": "① 댓글로 일 맡기기\n댓글에 AI를 불러 수정 요청\nAI가 고친 곳은 변경 내용 추적\n누가, 어디서 가져왔는지 기록"
+  },
+  {
+   "image": "slide-05.png",
+   "text": "② 숫자는 알아서 최신\n고객 관리·DB 숫자를 시트에 연결\n원본이 바뀌면 수정 제안이 뜸\n함수 500개 이상·피벗 표 지원"
+  },
+  {
+   "image": "slide-06.png",
+   "text": "③ 문서가 발표 자료로\n같은 문서를 발표 자료로 변환\nAI 커서로 작업 위치가 보임\nWord·Excel·PPT 가져오기·내보내기"
+  },
+  {
+   "image": "slide-07.png",
+   "text": "주의할 점\n아직 시험판, 관리자 신청 필요\n시험판 서버 지역에 서울은 빠짐\nQuick 구독 필요, 추가 요금은 없음"
+  },
+  {
+   "image": "slide-08.png",
+   "text": "오늘 할 일\n회사가 AWS를 쓰면 IT팀에 문의\nQuick 무료 요금제로 먼저 체험\nAI 수정은 꼭 읽고 승인하기"
+  },
+  {
+   "image": "slide-09.png",
+   "text": "이번 주 실험\n다음 보고서 초안 한 편만\nAI에 맡기고 고친 곳 비교\n줄어든 시간을 재 보세요"
+  }
+ ]
+}
