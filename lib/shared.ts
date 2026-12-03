@@ -31,6 +31,8 @@ export const NAV_LINKS: ReadonlyArray<{ href: string; label: string; external?: 
 ];
 
 export const SISTER_LINKS = [
+  { href: "https://nadoo-traffic-ai.vercel.app", label: "나두 유튜브 신호등 · AI툴" },
+  { href: "https://nadoo-traffic-it.vercel.app", label: "나두 유튜브 신호등 · IT리뷰" },
   { href: "https://ai-tools-site-liart-one.vercel.app", label: "나두Ai 홈" },
   { href: "https://tinalinkeom.vercel.app", label: "Tina 링크 허브" },
   { href: "https://tinalinkeom.vercel.app/ebook", label: "전자책" },
